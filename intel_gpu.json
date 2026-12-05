@@ -729,8 +729,8 @@
     "description": "Intel GPU driver for consumer Arc and Xe graphics."
   },
   "arc_consumer_mobile": {
-    "version": "32.0.101.7092",
-    "link": "https://downloadmirror.intel.com/929468/gfx_win_101.7092.exe",
+    "version": "32.0.101.7095",
+    "link": "https://downloadmirror.intel.com/934571/gfx_win_101.7095.exe",
     "SupportedGPUs": [
       "4626",
       "4626",
