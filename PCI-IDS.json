@@ -25689,6 +25689,10 @@
           }
         }
       },
+      "10fa": {
+        "name": "TU117 High Definition Audio Controller",
+        "subsystems": {}
+      },
       "1140": {
         "name": "GF117M [GeForce 610M/710M/810M/820M / GT 620M/625M/630M/720M]",
         "subsystems": {
