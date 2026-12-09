@@ -2651,7 +2651,7 @@
         "subsystems": {}
       },
       "4a4e": {
-        "name": "RV420/M18 [Mobility Radeon 9800]",
+        "name": "R420/M18 [Mobility Radeon 9800]",
         "subsystems": {}
       },
       "4a4f": {
@@ -61777,132 +61777,216 @@
         "name": "Ice Lake Xeon Non-Transparent Bridge",
         "subsystems": {}
       },
+      "3480": {
+        "name": "495 Series Chipset On-Package eSPI",
+        "subsystems": {}
+      },
+      "3481": {
+        "name": "495 Series Chipset On-Package U Full Featured ES eSPI",
+        "subsystems": {}
+      },
       "3482": {
-        "name": "Ice Lake-LP LPC Controller",
+        "name": "495 Series Chipset On-Package U Premium eSPI",
+        "subsystems": {}
+      },
+      "3486": {
+        "name": "495 Series Chipset On-Package Y Full Featured ES eSPI",
+        "subsystems": {}
+      },
+      "3487": {
+        "name": "495 Series Chipset On-Package Y Premium eSPI",
+        "subsystems": {}
+      },
+      "349f": {
+        "name": "495 Series Chipset On-Package eSPI",
+        "subsystems": {}
+      },
+      "34a0": {
+        "name": "495 Series Chipset On-Package P2SB",
+        "subsystems": {}
+      },
+      "34a1": {
+        "name": "495 Series Chipset On-Package PMC",
         "subsystems": {}
       },
       "34a3": {
-        "name": "Ice Lake-LP SMBus Controller",
+        "name": "495 Series Chipset On-Package SMBus",
         "subsystems": {}
       },
       "34a4": {
-        "name": "Ice Lake-LP SPI Controller",
+        "name": "495 Series Chipset On-Package SPI (flash)",
         "subsystems": {}
       },
       "34a8": {
-        "name": "Ice Lake-LP Serial IO UART Controller #0",
+        "name": "495 Series Chipset On-Package UART #0",
         "subsystems": {}
       },
       "34a9": {
-        "name": "Ice Lake-LP Serial IO UART Controller #1",
+        "name": "495 Series Chipset On-Package UART #1",
         "subsystems": {}
       },
       "34aa": {
-        "name": "Ice Lake-LP Serial IO SPI Controller #0",
+        "name": "495 Series Chipset On-Package GSPI #0",
         "subsystems": {}
       },
       "34ab": {
-        "name": "Ice Lake-LP Serial IO SPI Controller #1",
+        "name": "495 Series Chipset On-Package GSPI #1",
         "subsystems": {}
       },
       "34b0": {
-        "name": "Ice Lake-LP PCI Express Root Port #9",
+        "name": "495 Series Chipset On-Package PCIe Root Port #9",
         "subsystems": {}
       },
       "34b1": {
-        "name": "Ice Lake-LP PCIe Port #10",
+        "name": "495 Series Chipset On-Package PCIe Root Port #10",
+        "subsystems": {}
+      },
+      "34b2": {
+        "name": "495 Series Chipset On-Package PCIe Root Port #11",
+        "subsystems": {}
+      },
+      "34b3": {
+        "name": "495 Series Chipset On-Package PCIe Root Port #12",
         "subsystems": {}
       },
       "34b4": {
-        "name": "Ice Lake-LP PCIe Port #13",
+        "name": "495 Series Chipset On-Package PCIe Root Port #13",
         "subsystems": {}
       },
       "34b5": {
-        "name": "Ice Lake-LP PCIe Port #14",
+        "name": "495 Series Chipset On-Package PCIe Root Port #14",
+        "subsystems": {}
+      },
+      "34b6": {
+        "name": "495 Series Chipset On-Package PCIe Root Port #15",
         "subsystems": {}
       },
       "34b7": {
-        "name": "Ice Lake-LP PCI Express Root Port #16",
+        "name": "495 Series Chipset On-Package PCIe Root Port #16",
         "subsystems": {}
       },
       "34b8": {
-        "name": "Ice Lake-LP PCIe Port #1",
+        "name": "495 Series Chipset On-Package PCIe Root Port #1",
+        "subsystems": {}
+      },
+      "34b9": {
+        "name": "495 Series Chipset On-Package PCIe Root Port #2",
         "subsystems": {}
       },
       "34ba": {
-        "name": "Ice Lake-LP PCI Express Root Port #3",
+        "name": "495 Series Chipset On-Package PCIe Root Port #3",
         "subsystems": {}
       },
       "34bb": {
-        "name": "Ice Lake-LP PCIe Port #4",
+        "name": "495 Series Chipset On-Package PCIe Root Port #4",
         "subsystems": {}
       },
       "34bc": {
-        "name": "Ice Lake-LP PCI Express Root Port #5",
+        "name": "495 Series Chipset On-Package PCIe Root Port #5",
         "subsystems": {}
       },
       "34bd": {
-        "name": "Ice Lake-LP PCIe Port #6",
+        "name": "495 Series Chipset On-Package PCIe Root Port #6",
         "subsystems": {}
       },
       "34be": {
-        "name": "Ice Lake-LP PCIe Port #7",
+        "name": "495 Series Chipset On-Package PCIe Root Port #7",
         "subsystems": {}
       },
       "34bf": {
-        "name": "Ice Lake-LP PCIe Port #8",
+        "name": "495 Series Chipset On-Package PCIe Root Port #8",
         "subsystems": {}
       },
       "34c4": {
-        "name": "Ice Lake-LP SD Host Controller",
+        "name": "495 Series Chipset On-Package eMMC",
         "subsystems": {}
       },
       "34c5": {
-        "name": "Ice Lake-LP Serial IO I2c Controller #4",
+        "name": "495 Series Chipset On-Package I2C #4",
         "subsystems": {}
       },
       "34c6": {
-        "name": "Ice Lake-LP Serial IO I2c Controller #5",
+        "name": "495 Series Chipset On-Package I2C #5",
+        "subsystems": {}
+      },
+      "34c7": {
+        "name": "495 Series Chipset On-Package UART #2",
         "subsystems": {}
       },
       "34c8": {
-        "name": "Ice Lake-LP Smart Sound Technology Audio Controller",
+        "name": "495 Series Chipset On-Package AVS",
+        "subsystems": {}
+      },
+      "34cf": {
+        "name": "495 Series Chipset On-Package AVS",
         "subsystems": {}
       },
       "34d3": {
-        "name": "Ice Lake-LP SATA Controller [AHCI mode]",
+        "name": "495 Series Chipset On-Package SATA (AHCI)",
+        "subsystems": {}
+      },
+      "34d5": {
+        "name": "495 Series Chipset On-Package SATA (RAID 0/1/5/10) no premium",
+        "subsystems": {}
+      },
+      "34d7": {
+        "name": "495 Series Chipset On-Package SATA (RAID 0/1/5/10) premium",
         "subsystems": {}
       },
       "34e0": {
-        "name": "Ice Lake-LP Management Engine",
+        "name": "495 Series Chipset On-Package CSME HECI #1",
+        "subsystems": {}
+      },
+      "34e1": {
+        "name": "495 Series Chipset On-Package CSME HECI #2",
+        "subsystems": {}
+      },
+      "34e2": {
+        "name": "495 Series Chipset On-Package CSME IDE-R",
+        "subsystems": {}
+      },
+      "34e3": {
+        "name": "495 Series Chipset On-Package CSME KT-R",
+        "subsystems": {}
+      },
+      "34e4": {
+        "name": "495 Series Chipset On-Package CSME HECI #3",
+        "subsystems": {}
+      },
+      "34e5": {
+        "name": "495 Series Chipset On-Package CSME HECI #4",
         "subsystems": {}
       },
       "34e8": {
-        "name": "Ice Lake-LP Serial IO I2C Controller #0",
+        "name": "495 Series Chipset On-Package I2C #0",
         "subsystems": {}
       },
       "34e9": {
-        "name": "Ice Lake-LP Serial IO I2C Controller #1",
+        "name": "495 Series Chipset On-Package I2C #1",
         "subsystems": {}
       },
       "34ea": {
-        "name": "Ice Lake-LP Serial IO I2C Controller #2",
+        "name": "495 Series Chipset On-Package I2C #2",
         "subsystems": {}
       },
       "34eb": {
-        "name": "Ice Lake-LP Serial IO I2C Controller #3",
+        "name": "495 Series Chipset On-Package I2C #3",
         "subsystems": {}
       },
       "34ed": {
-        "name": "Ice Lake-LP USB 3.1 xHCI Host Controller",
+        "name": "495 Series Chipset On-Package USB (10 Gb/s) xHCI",
+        "subsystems": {}
+      },
+      "34ee": {
+        "name": "495 Series Chipset On-Package USB (5 Gb/s) xDCI",
         "subsystems": {}
       },
       "34ef": {
-        "name": "Ice Lake-LP DRAM Controller",
+        "name": "495 Series Chipset On-Package Shared SRAM",
         "subsystems": {}
       },
       "34f0": {
-        "name": "Ice Lake-LP PCH CNVi WiFi",
+        "name": "495 Series Chipset On-Package CNVi Wi-Fi/Bluetooth",
         "subsystems": {
           "1a56 1552": {
             "name": "Killer(R) Wireless-AC 1550i Wireless Network Adapter (9560NGW)",
@@ -61921,12 +62005,28 @@
           }
         }
       },
+      "34f1": {
+        "name": "495 Series Chipset On-Package CNVi Wi-Fi/Bluetooth",
+        "subsystems": {}
+      },
+      "34f2": {
+        "name": "495 Series Chipset On-Package CNVi Wi-Fi/Bluetooth",
+        "subsystems": {}
+      },
+      "34f3": {
+        "name": "495 Series Chipset On-Package CNVi Wi-Fi/Bluetooth",
+        "subsystems": {}
+      },
       "34f8": {
-        "name": "Ice Lake-LP SD Controller",
+        "name": "495 Series Chipset On-Package SDXC",
+        "subsystems": {}
+      },
+      "34fb": {
+        "name": "495 Series Chipset On-Package GSPI #2",
         "subsystems": {}
       },
       "34fc": {
-        "name": "Ice Lake-LP Integrated Sensor Solution",
+        "name": "495 Series Chipset On-Package ISH",
         "subsystems": {}
       },
       "3500": {
@@ -65972,31 +66072,55 @@
         "subsystems": {}
       },
       "4601": {
-        "name": "Alder Lake-U15 Host and DRAM Controller",
+        "name": "12th Gen Core Processor 2P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4602": {
-        "name": "Alder Lake Host and DRAM Controller",
+        "name": "12th Gen Core Processor 2P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "4609": {
+        "name": "12th Gen Core Processor 2P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "460a": {
+        "name": "12th Gen Core Processor 2P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "460d": {
-        "name": "12th Gen Core Processor PCI Express x16 Controller #1",
+        "name": "12th/13th/14th Gen Core Processor PCIe Root Port",
+        "subsystems": {}
+      },
+      "460e": {
+        "name": "12th/13th/14th Gen Core Processor USB xDCI",
+        "subsystems": {}
+      },
+      "4610": {
+        "name": "12th/14th Gen Core Processor 2P+0E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "4617": {
+        "name": "Core i3 N300/N305|Core 3 N350/N355 Processor Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4619": {
-        "name": "Core i9/i7/i5/i3 Host Bridge/DRAM Registers",
+        "name": "12th Gen Core Processor 1P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "461a": {
+        "name": "12th Gen Core Processor 1P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "461b": {
-        "name": "Alder Lake-N Processor Host Bridge/DRAM Registers",
+        "name": "N200/N250 Processor Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "461c": {
-        "name": "Alder Lake-N Processor Host Bridge/DRAM Registers",
+        "name": "N100/N150 Processor Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "461d": {
-        "name": "Alder Lake Innovation Platform Framework Processor Participant",
+        "name": "12th/13th/14th Gen Core Processor DTT",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66006,7 +66130,7 @@
         }
       },
       "461e": {
-        "name": "Alder Lake-P Thunderbolt 4 USB Controller",
+        "name": "12th/13th/14th Gen Core Processor USB xHCI",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66016,7 +66140,15 @@
         }
       },
       "461f": {
-        "name": "Alder Lake-P Thunderbolt 4 PCI Express Root Port #3",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt PCIe Root Port #3",
+        "subsystems": {}
+      },
+      "4621": {
+        "name": "12th Gen Core Processor 4P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "4623": {
+        "name": "12th Gen Core Processor 4P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4626": {
@@ -66028,19 +66160,39 @@
         "subsystems": {}
       },
       "4629": {
-        "name": "12th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "12th Gen Core Processor 4P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "462a": {
         "name": "AlderLake-P [UHD Graphics]",
         "subsystems": {}
       },
+      "462b": {
+        "name": "12th Gen Core Processor 4P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "462d": {
+        "name": "12th/13th/14th Gen Core Processor PCIe Root Port",
+        "subsystems": {}
+      },
+      "462e": {
+        "name": "Core i3 N300/N305|Core 3 N350/N355|N100/N150/N200/N250 Processor IPU",
+        "subsystems": {}
+      },
       "462f": {
-        "name": "Alder Lake-P Thunderbolt 4 PCI Express Root Port #2",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt PCIe Root Port #2",
+        "subsystems": {}
+      },
+      "4630": {
+        "name": "12th/13th/14th Gen Core Processor 4P+0E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4636": {
         "name": "AlderLake-P [UHD Graphics]",
+        "subsystems": {}
+      },
+      "4637": {
+        "name": "12th/13th Gen Core Processor 8P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4638": {
@@ -66051,12 +66203,16 @@
         "name": "AlderLake-P [UHD Graphics]",
         "subsystems": {}
       },
+      "463b": {
+        "name": "12th/13th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
       "463d": {
-        "name": "12th Gen Core Processor PCI Express x4 Controller #2",
+        "name": "12th/13th/14th Gen Core Processor PCIe Root Port",
         "subsystems": {}
       },
       "463e": {
-        "name": "Alder Lake-P Thunderbolt 4 NHI #0",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt DMA0",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66066,11 +66222,15 @@
         }
       },
       "463f": {
-        "name": "Alder Lake-P Thunderbolt 4 PCI Express Root Port #1",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt PCIe Root Port #1",
+        "subsystems": {}
+      },
+      "4640": {
+        "name": "13th/14th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4641": {
-        "name": "12th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "12th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66079,16 +66239,28 @@
           }
         }
       },
+      "4647": {
+        "name": "13th Gen Core Processor 6P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "4648": {
+        "name": "12th/13th/14th Gen Core Processor 6P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "4649": {
+        "name": "12th Gen Core Processor 6P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
       "464d": {
-        "name": "12th Gen Core Processor PCI Express x4 Controller #0",
+        "name": "12th/13th/14th Gen Core Processor PCIe Root Port",
         "subsystems": {}
       },
       "464e": {
-        "name": "Alder Lake-N Processor USB 3.2 xHCI Controller",
+        "name": "Core i3 N300/N305|Core 3 N350/N355|N100/N150/N200/N250 Processor USB xHCI",
         "subsystems": {}
       },
       "464f": {
-        "name": "12th Gen Core Processor Gaussian & Neural Accelerator",
+        "name": "12th/13th/14th Gen Core Processor GNA",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66098,39 +66270,47 @@
         }
       },
       "4650": {
-        "name": "12th Gen Core Processor Host Bridge",
+        "name": "12th Gen Core Processor 6P+0E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "465d": {
-        "name": "Alder Lake Imaging Signal Processor",
+        "name": "12th/13th/14th Gen Core Processor IPU",
+        "subsystems": {}
+      },
+      "465e": {
+        "name": "Core i3 N300/N305|Core 3 N350/N355|N100/N150/N200/N250 Processor USB xDCI",
         "subsystems": {}
       },
       "4660": {
-        "name": "12th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "12th Gen Core Processor 8P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "4668": {
-        "name": "12th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "12th Gen Core Processor 8P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "466d": {
-        "name": "Alder Lake-P Thunderbolt 4 NHI #1",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt DMA1",
         "subsystems": {}
       },
       "466e": {
-        "name": "Alder Lake-P Thunderbolt 4 PCI Express Root Port #0",
+        "name": "12th/13th/14th Gen Core Processor Thunderbolt PCIe Root Port #0",
+        "subsystems": {}
+      },
+      "466f": {
+        "name": "12th/13th/14th Gen Core Processor Trace Hub",
         "subsystems": {}
       },
       "467d": {
-        "name": "Platform Monitoring Technology",
+        "name": "12th/13th/14th Gen Core Processor Crash Log and Telemetry",
         "subsystems": {}
       },
       "467e": {
-        "name": "GNA Scoring Accelerator",
+        "name": "Core i3 N300/N305|Core 3 N350/N355|N100/N150/N200/N250 Processor GNA",
         "subsystems": {}
       },
       "467f": {
-        "name": "Volume Management Device NVMe RAID Controller",
+        "name": "12th/13th/14th Gen Core Processor VMD",
         "subsystems": {}
       },
       "4680": {
@@ -66433,16 +66613,276 @@
         "name": "RocketLake-S [UHD Graphics]",
         "subsystems": {}
       },
+      "4d00": {
+        "name": "Core Processor (Series 3) eSPI",
+        "subsystems": {}
+      },
+      "4d1f": {
+        "name": "Core Processor (Series 3) eSPI",
+        "subsystems": {}
+      },
+      "4d20": {
+        "name": "Core Processor (Series 3) P2SB",
+        "subsystems": {}
+      },
+      "4d21": {
+        "name": "Core Processor (Series 3) PMC",
+        "subsystems": {}
+      },
+      "4d22": {
+        "name": "Core Processor (Series 3) SMBus",
+        "subsystems": {}
+      },
+      "4d23": {
+        "name": "Core Processor (Series 3) SPI (flash)",
+        "subsystems": {}
+      },
+      "4d24": {
+        "name": "Core Processor (Series 3) Trace Hub",
+        "subsystems": {}
+      },
+      "4d25": {
+        "name": "Core Processor (Series 3) UART #0",
+        "subsystems": {}
+      },
+      "4d26": {
+        "name": "Core Processor (Series 3) UART #1",
+        "subsystems": {}
+      },
+      "4d27": {
+        "name": "Core Processor (Series 3) GSPI #0",
+        "subsystems": {}
+      },
+      "4d28": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d29": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2a": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2b": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2c": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2d": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2e": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d2f": {
+        "name": "Core Processor (Series 3) HD Audio",
+        "subsystems": {}
+      },
+      "4d30": {
+        "name": "Core Processor (Series 3) GSPI #1",
+        "subsystems": {}
+      },
+      "4d31": {
+        "name": "Core Processor (Series 3) USB-C xHCI",
+        "subsystems": {}
+      },
+      "4d33": {
+        "name": "Core Processor (Series 3) Thunderbolt DMA0",
+        "subsystems": {}
+      },
+      "4d3c": {
+        "name": "Core Processor (Series 3) PCIe Root Port #1",
+        "subsystems": {}
+      },
+      "4d3d": {
+        "name": "Core Processor (Series 3) PCIe Root Port #2",
+        "subsystems": {}
+      },
+      "4d3e": {
+        "name": "Core Processor (Series 3) PCIe Root Port #3",
+        "subsystems": {}
+      },
+      "4d3f": {
+        "name": "Core Processor (Series 3) PCIe Root Port #4",
+        "subsystems": {}
+      },
+      "4d40": {
+        "name": "Core Processor (Series 3) CNVi WiFi",
+        "subsystems": {}
+      },
+      "4d41": {
+        "name": "Core Processor (Series 3) CNVi WiFi",
+        "subsystems": {}
+      },
+      "4d42": {
+        "name": "Core Processor (Series 3) CNVi WiFi",
+        "subsystems": {}
+      },
+      "4d43": {
+        "name": "Core Processor (Series 3) CNVi WiFi",
+        "subsystems": {}
+      },
+      "4d44": {
+        "name": "Core Processor (Series 3) IEH #0",
+        "subsystems": {}
+      },
+      "4d45": {
+        "name": "Core Processor (Series 3) ISH",
+        "subsystems": {}
+      },
+      "4d46": {
+        "name": "Core Processor (Series 3) GSPI #2",
+        "subsystems": {}
+      },
+      "4d47": {
+        "name": "Core Processor (Series 3) UFS",
+        "subsystems": {}
+      },
+      "4d48": {
+        "name": "Core Processor (Series 3) THC #0 ID1",
+        "subsystems": {}
+      },
+      "4d49": {
+        "name": "Core Processor (Series 3) THC #0 ID2",
+        "subsystems": {}
+      },
+      "4d4a": {
+        "name": "Core Processor (Series 3) THC #1 ID1",
+        "subsystems": {}
+      },
+      "4d4b": {
+        "name": "Core Processor (Series 3) THC #1 ID2",
+        "subsystems": {}
+      },
+      "4d4c": {
+        "name": "Core Processor (Series 3) P2SB",
+        "subsystems": {}
+      },
+      "4d4e": {
+        "name": "Core Processor (Series 3) USB-C PCIe Root Port #21",
+        "subsystems": {}
+      },
+      "4d4f": {
+        "name": "Core Processor (Series 3) USB-C PCIe Root Port #22",
+        "subsystems": {}
+      },
+      "4d50": {
+        "name": "Core Processor (Series 3) I2C #4",
+        "subsystems": {}
+      },
+      "4d51": {
+        "name": "Core Processor (Series 3) I2C #5",
+        "subsystems": {}
+      },
+      "4d52": {
+        "name": "Core Processor (Series 3) UART #2",
+        "subsystems": {}
+      },
+      "4d53": {
+        "name": "Core Processor (Series 3) IEH #1",
+        "subsystems": {}
+      },
+      "4d5c": {
+        "name": "Core Processor (Series 3) PCIe Root Port #6",
+        "subsystems": {}
+      },
+      "4d5d": {
+        "name": "Core Processor (Series 3) CSME HECI #1",
+        "subsystems": {}
+      },
+      "4d5e": {
+        "name": "Core Processor (Series 3) CSME HECI #2",
+        "subsystems": {}
+      },
+      "4d5f": {
+        "name": "Core Processor (Series 3) CSME HECI #3",
+        "subsystems": {}
+      },
+      "4d61": {
+        "name": "Core Processor (Series 3) PCIe Root Port #5",
+        "subsystems": {}
+      },
       "4d62": {
-        "name": "Core Processors (Series 3 for Edge) CSME HECI #1",
+        "name": "Core Processor (Series 3) CSME HECI #1",
         "subsystems": {}
       },
       "4d63": {
-        "name": "Core Processors (Series 3 for Edge) CSME HECI #2",
+        "name": "Core Processor (Series 3) CSME HECI #2",
         "subsystems": {}
       },
       "4d64": {
-        "name": "Core Processors (Series 3 for Edge) CSME HECI #3",
+        "name": "Core Processor (Series 3) CSME HECI #3",
+        "subsystems": {}
+      },
+      "4d6f": {
+        "name": "Core Processor (Series 3) I3C #2",
+        "subsystems": {}
+      },
+      "4d70": {
+        "name": "Core Processor (Series 3) CSME HECI #1 (CSE)",
+        "subsystems": {}
+      },
+      "4d71": {
+        "name": "Core Processor (Series 3) CSME HECI #2 (CSE)",
+        "subsystems": {}
+      },
+      "4d72": {
+        "name": "Core Processor (Series 3) CSME IDE-R",
+        "subsystems": {}
+      },
+      "4d73": {
+        "name": "Core Processor (Series 3) CSME KT-R",
+        "subsystems": {}
+      },
+      "4d74": {
+        "name": "Core Processor (Series 3) CSME HECI #3 (CSE)",
+        "subsystems": {}
+      },
+      "4d75": {
+        "name": "Core Processor (Series 3) CSME HECI #4 (CSE)",
+        "subsystems": {}
+      },
+      "4d76": {
+        "name": "Core Processor (Series 3) CNVi Bluetooth",
+        "subsystems": {}
+      },
+      "4d78": {
+        "name": "Core Processor (Series 3) I2C #0",
+        "subsystems": {}
+      },
+      "4d79": {
+        "name": "Core Processor (Series 3) I2C #1",
+        "subsystems": {}
+      },
+      "4d7a": {
+        "name": "Core Processor (Series 3) I2C #2",
+        "subsystems": {}
+      },
+      "4d7b": {
+        "name": "Core Processor (Series 3) I2C #3",
+        "subsystems": {}
+      },
+      "4d7c": {
+        "name": "Core Processor (Series 3) I3C #1",
+        "subsystems": {}
+      },
+      "4d7d": {
+        "name": "Core Processor (Series 3) USB xHCI",
+        "subsystems": {}
+      },
+      "4d7e": {
+        "name": "Core Processor (Series 3) USB xDCI",
+        "subsystems": {}
+      },
+      "4d7f": {
+        "name": "Core Processor (Series 3) Shared SRAM",
         "subsystems": {}
       },
       "4d87": {
@@ -66815,12 +67255,16 @@
         "name": "EP80579 Integrated Processor with QuickAssist TDM",
         "subsystems": {}
       },
+      "5180": {
+        "name": "600/700 Series Chipset On-Package eSPI",
+        "subsystems": {}
+      },
       "5181": {
-        "name": "Alder Lake PCH-P LPC/eSPI Controller",
+        "name": "600/700 Series Chipset On-Package eSPI",
         "subsystems": {}
       },
       "5182": {
-        "name": "Alder Lake PCH eSPI Controller",
+        "name": "600/700 Series Chipset On-Package eSPI",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66830,11 +67274,11 @@
         }
       },
       "5187": {
-        "name": "Alder Lake LPC Controller",
+        "name": "600/700 Series Chipset On-Package eSPI",
         "subsystems": {}
       },
       "519d": {
-        "name": "Raptor Lake LPC/eSPI Controller",
+        "name": "600/700 Series Chipset On-Package eSPI",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -66843,8 +67287,20 @@
           }
         }
       },
+      "519f": {
+        "name": "600/700 Series Chipset On-Package eSPI",
+        "subsystems": {}
+      },
+      "51a0": {
+        "name": "600/700 Series Chipset On-Package P2SB",
+        "subsystems": {}
+      },
+      "51a1": {
+        "name": "600/700 Series Chipset On-Package PMC",
+        "subsystems": {}
+      },
       "51a3": {
-        "name": "Alder Lake PCH-P SMBus Host Controller",
+        "name": "600/700 Series Chipset On-Package SMBus",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66859,7 +67315,7 @@
         }
       },
       "51a4": {
-        "name": "Alder Lake-P PCH SPI Controller",
+        "name": "600/700 Series Chipset On-Package SPI (flash)",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66873,64 +67329,88 @@
           }
         }
       },
+      "51a6": {
+        "name": "600/700 Series Chipset On-Package Trace Hub",
+        "subsystems": {}
+      },
       "51a8": {
-        "name": "Alder Lake PCH UART #0",
+        "name": "600/700 Series Chipset On-Package UART #0",
         "subsystems": {}
       },
       "51a9": {
-        "name": "Alder Lake PCH UART #1",
+        "name": "600/700 Series Chipset On-Package UART #1",
         "subsystems": {}
       },
       "51aa": {
-        "name": "Alder Lake SPI Controller",
+        "name": "600/700 Series Chipset On-Package GSPI #0",
         "subsystems": {}
       },
       "51ab": {
-        "name": "Alder Lake SPI Controller",
+        "name": "600/700 Series Chipset On-Package GSPI #1",
         "subsystems": {}
       },
       "51b0": {
-        "name": "Alder Lake PCI Express Root Port #9",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #9",
         "subsystems": {}
       },
       "51b1": {
-        "name": "Alder Lake PCI Express x1 Root Port #10",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #10",
         "subsystems": {}
       },
       "51b2": {
-        "name": "Alder Lake PCI Express x1 Root Port #11",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #11",
         "subsystems": {}
       },
       "51b3": {
-        "name": "Alder Lake PCI Express Root Port #12",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #12",
+        "subsystems": {}
+      },
+      "51b8": {
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #1",
+        "subsystems": {}
+      },
+      "51b9": {
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #2",
+        "subsystems": {}
+      },
+      "51ba": {
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #3",
         "subsystems": {}
       },
       "51bb": {
-        "name": "Alder Lake-P PCH PCIe Root Port #4",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #4",
         "subsystems": {}
       },
       "51bc": {
-        "name": "Alder Lake PCI Express x4 Root Port #5",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #5",
         "subsystems": {}
       },
       "51bd": {
-        "name": "Alder Lake-P PCH PCIe Root Port #6",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #6",
+        "subsystems": {}
+      },
+      "51be": {
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #7",
         "subsystems": {}
       },
       "51bf": {
-        "name": "Alder Lake PCH-P PCI Express Root Port #9",
+        "name": "600/700 Series Chipset On-Package PCIe Root Port #8",
         "subsystems": {}
       },
       "51c5": {
-        "name": "Alder Lake-P Serial IO I2C Controller #0",
+        "name": "600/700 Series Chipset On-Package I2C #4",
         "subsystems": {}
       },
       "51c6": {
-        "name": "Alder Lake-P Serial IO I2C Controller #1",
+        "name": "600/700 Series Chipset On-Package I2C #5",
+        "subsystems": {}
+      },
+      "51c7": {
+        "name": "600/700 Series Chipset On-Package UART #2",
         "subsystems": {}
       },
       "51c8": {
-        "name": "Alder Lake PCH-P High Definition Audio Controller",
+        "name": "600/700 Series Chipset On-Package HD Audio",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66939,8 +67419,12 @@
           }
         }
       },
+      "51c9": {
+        "name": "600/700 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
       "51ca": {
-        "name": "Raptor Lake-P/U/H cAVS",
+        "name": "600/700 Series Chipset On-Package HD Audio",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -66949,12 +67433,36 @@
           }
         }
       },
+      "51cb": {
+        "name": "600 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
       "51cc": {
-        "name": "Alder Lake Smart Sound Technology Audio Controller",
+        "name": "600 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
+      "51cd": {
+        "name": "600 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
+      "51ce": {
+        "name": "600 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
+      "51cf": {
+        "name": "600/700 Series Chipset On-Package HD Audio",
+        "subsystems": {}
+      },
+      "51d0": {
+        "name": "600/700 Series Chipset On-Package THC #0",
+        "subsystems": {}
+      },
+      "51d1": {
+        "name": "600/700 Series Chipset On-Package THC #1",
         "subsystems": {}
       },
       "51d3": {
-        "name": "Alder Lake-P SATA AHCI Controller",
+        "name": "600/700 Series Chipset On-Package SATA (AHCI)",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66963,16 +67471,24 @@
           }
         }
       },
+      "51d7": {
+        "name": "600/700 Series Chipset On-Package SATA (RAID 0/1/5/10) Premium",
+        "subsystems": {}
+      },
       "51d8": {
-        "name": "Alder Lake-P Serial IO I2C Controller #2",
+        "name": "600/700 Series Chipset On-Package I2C #6",
         "subsystems": {}
       },
       "51d9": {
-        "name": "Alder Lake-P Serial IO I2C Controller #3",
+        "name": "600/700 Series Chipset On-Package I2C #7",
+        "subsystems": {}
+      },
+      "51da": {
+        "name": "600/700 Series Chipset On-Package UART #3",
         "subsystems": {}
       },
       "51e0": {
-        "name": "Alder Lake PCH HECI Controller",
+        "name": "600/700 Series Chipset On-Package CSME HECI #1",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66986,8 +67502,16 @@
           }
         }
       },
+      "51e1": {
+        "name": "600/700 Series Chipset On-Package CSME HECI #2",
+        "subsystems": {}
+      },
+      "51e2": {
+        "name": "600/700 Series Chipset On-Package CSME IDE-R",
+        "subsystems": {}
+      },
       "51e3": {
-        "name": "Alder Lake AMT SOL Redirection",
+        "name": "600/700 Series Chipset On-Package CSME KT-R",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -66996,8 +67520,16 @@
           }
         }
       },
+      "51e4": {
+        "name": "600/700 Series Chipset On-Package CSME HECI #3",
+        "subsystems": {}
+      },
+      "51e5": {
+        "name": "600/700 Series Chipset On-Package CSME HECI #4",
+        "subsystems": {}
+      },
       "51e8": {
-        "name": "Alder Lake PCH Serial IO I2C Controller #0",
+        "name": "600/700 Series Chipset On-Package I2C #0",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -67012,7 +67544,7 @@
         }
       },
       "51e9": {
-        "name": "Alder Lake PCH Serial IO I2C Controller #1",
+        "name": "600/700 Series Chipset On-Package I2C #1",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -67027,15 +67559,15 @@
         }
       },
       "51ea": {
-        "name": "Alder Lake PCH Serial IO I2C Controller #2",
+        "name": "600/700 Series Chipset On-Package I2C #2",
         "subsystems": {}
       },
       "51eb": {
-        "name": "Alder Lake PCH Serial IO I2C Controller #3",
+        "name": "600/700 Series Chipset On-Package I2C #3",
         "subsystems": {}
       },
       "51ed": {
-        "name": "Alder Lake PCH USB 3.2 xHCI Host Controller",
+        "name": "600/700 Series Chipset On-Package USB (10 Gb/s) xHCI",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -67049,8 +67581,12 @@
           }
         }
       },
+      "51ee": {
+        "name": "600/700 Series Chipset On-Package USB (5 Gb/s) xDCI",
+        "subsystems": {}
+      },
       "51ef": {
-        "name": "Alder Lake PCH Shared SRAM",
+        "name": "600/700 Series Chipset On-Package Shared SRAM",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -67065,7 +67601,7 @@
         }
       },
       "51f0": {
-        "name": "Alder Lake-P PCH CNVi WiFi",
+        "name": "600/700 Series Chipset On-Package CNVi Wi-Fi",
         "subsystems": {
           "1a56 1652": {
             "name": "Dual Band Wi-Fi 6(802.11ax) Killer AX1650i 160MHz 2x2 [Cyclone Peak]",
@@ -67155,7 +67691,7 @@
         }
       },
       "51f1": {
-        "name": "Raptor Lake PCH CNVi WiFi",
+        "name": "600/700 Series Chipset On-Package CNVi Wi-Fi",
         "subsystems": {
           "8086 4090": {
             "name": "Wi-Fi 6E AX211 160MHz",
@@ -67164,8 +67700,20 @@
           }
         }
       },
+      "51f2": {
+        "name": "600/700 Series Chipset On-Package CNVi Wi-Fi",
+        "subsystems": {}
+      },
+      "51f3": {
+        "name": "600/700 Series Chipset On-Package CNVi Wi-Fi",
+        "subsystems": {}
+      },
+      "51fb": {
+        "name": "600/700 Series Chipset On-Package GSPI #2",
+        "subsystems": {}
+      },
       "51fc": {
-        "name": "Alder Lake-P Integrated Sensor Hub",
+        "name": "600/700 Series Chipset On-Package ISH",
         "subsystems": {
           "1028 0b10": {
             "name": "Precision 3571",
@@ -67180,7 +67728,7 @@
         }
       },
       "51ff": {
-        "name": "Alder Lake UFS Controller",
+        "name": "600/700 Series Chipset On-Package UFS",
         "subsystems": {}
       },
       "5200": {
@@ -67201,8 +67749,16 @@
         "name": "80310 (IOP) IO Processor",
         "subsystems": {}
       },
+      "5480": {
+        "name": "N-Series Processor Chipset On-Package eSPI",
+        "subsystems": {}
+      },
       "5481": {
         "name": "Alder Lake-N PCH eSPI Controller",
+        "subsystems": {}
+      },
+      "549f": {
+        "name": "N-Series Processor Chipset On-Package eSPI",
         "subsystems": {}
       },
       "54a0": {
