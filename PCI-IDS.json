@@ -31239,6 +31239,10 @@
         "name": "GB203GL [RTX PRO 4500 Blackwell Server Edition]",
         "subsystems": {}
       },
+      "2c3b": {
+        "name": "GB203GL [GB203 980]",
+        "subsystems": {}
+      },
       "2c58": {
         "name": "GB203M / GN22-X11 [GeForce RTX 5090 Max-Q / Mobile]",
         "subsystems": {}
@@ -31416,11 +31420,11 @@
         "subsystems": {}
       },
       "307e": {
-        "name": "GR100",
+        "name": "GR100 [VR NVL72 ES]",
         "subsystems": {}
       },
       "307f": {
-        "name": "GR100",
+        "name": "GR100 [VR NVL TS2B]",
         "subsystems": {}
       },
       "3080": {
