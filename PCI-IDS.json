@@ -68963,6 +68963,10 @@
         "name": "Nova Lake PCH-S CSME HECI #1",
         "subsystems": {}
       },
+      "6e6b": {
+        "name": "Nova Lake PCH-S Keyboard and Text (KT) Redirection",
+        "subsystems": {}
+      },
       "6e6e": {
         "name": "Nova Lake PCH-S USB 3.2 xHCI HC",
         "subsystems": {}
@@ -71007,63 +71011,79 @@
         "subsystems": {}
       },
       "7d03": {
-        "name": "Core Ultra 200H/200V Series Processors Dynamic Tuning Technology (DTT)",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) DTT",
         "subsystems": {}
       },
       "7d06": {
-        "name": "Core Ultra 200H Series Processors with 6 P-Cores 8 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200H) 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d0b": {
-        "name": "Core Ultra 200H/200V Series Processors VMD",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) VMD",
         "subsystems": {}
       },
       "7d0d": {
-        "name": "Core Ultra 200H/200V Series Processors Platform Monitoring Technology (PMT)",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) PMT",
         "subsystems": {}
       },
       "7d19": {
-        "name": "Core Ultra 200H/200V Series Processors IPU",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) IPU",
         "subsystems": {}
       },
       "7d1a": {
-        "name": "Core Ultra 200S/200S-Plus Series Processors with 8 P-Cores 16 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200S/200S-Plus) 8P+16E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d1b": {
-        "name": "Core Ultra 200S Series Processors with 8 P-Cores 12 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200S) 8P+12E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d1c": {
-        "name": "Core Ultra 200HX/HX-Plus Series Processors with 8 P-Cores 16 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200HX/HX-Plus) 8P+16E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d1d": {
-        "name": "Core Ultra 200H/200V Series Processors NPU",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) NPU",
+        "subsystems": {}
+      },
+      "7d21": {
+        "name": "Core Ultra Processors (Series PS) Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "7d22": {
+        "name": "Core Ultra Processors (Series PS) Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "7d23": {
+        "name": "Core Ultra Processors (Series PS) Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "7d24": {
+        "name": "Core Ultra Processors (Series PS) Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d29": {
-        "name": "Core Ultra 200S-Plus Series Processors with 6 P-Cores 12 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200S-Plus) 6P+12E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d2a": {
-        "name": "Core Ultra 200S Series Processors with 6 P-Cores 8 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200S) 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d2d": {
-        "name": "Core Ultra 200HX/HX-Plus Series Processors with 8 P-Cores 12 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200HX/HX-Plus) 8P+12E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d2f": {
-        "name": "Core Ultra 200HX Series Processors with 6 P-Cores 8 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200HX) 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d30": {
-        "name": "Core Ultra 200U Series Processors with 2 P-Cores 8 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200U) 2P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d35": {
-        "name": "Core Ultra 200S Series Processors with 6 P-Cores 4 E-Cores Host Bridge",
+        "name": "Core Ultra Processors (Series 200S) 6P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "7d40": {
@@ -71110,28 +71130,40 @@
         "name": "Meteor Lake-H eSPI Controller",
         "subsystems": {}
       },
+      "7e03": {
+        "name": "Core Ultra Processors (Series PS) eSPI",
+        "subsystems": {}
+      },
+      "7e20": {
+        "name": "Core Ultra Processors (Series PS) P2SB",
+        "subsystems": {}
+      },
+      "7e21": {
+        "name": "Core Ultra Processors (Series PS) PMC",
+        "subsystems": {}
+      },
       "7e22": {
-        "name": "Meteor Lake-P SMBus Controller",
+        "name": "Core Ultra Processors (Series PS) SMBus",
         "subsystems": {}
       },
       "7e23": {
-        "name": "Meteor Lake-P SPI Controller",
+        "name": "Core Ultra Processors (Series PS) SPI (flash)",
         "subsystems": {}
       },
       "7e24": {
-        "name": "Meteor Lake-P Trace Hub",
+        "name": "Core Ultra Processors (Series PS) Trace Hub",
         "subsystems": {}
       },
       "7e25": {
-        "name": "Meteor Lake-P Serial IO UART Controller #0",
+        "name": "Core Ultra Processors (Series PS) UART #0",
         "subsystems": {}
       },
       "7e26": {
-        "name": "Meteor Lake-P Serial IO UART Controller #1",
+        "name": "Core Ultra Processors (Series PS) UART #1",
         "subsystems": {}
       },
       "7e27": {
-        "name": "Meteor Lake-P Serial IO SPI Controller #0",
+        "name": "Core Ultra Processors (Series PS) GSPI #0",
         "subsystems": {}
       },
       "7e28": {
@@ -71139,11 +71171,39 @@
         "subsystems": {}
       },
       "7e30": {
-        "name": "Meteor Lake-P Serial IO SPI Controller #1",
+        "name": "Core Ultra Processors (Series PS) GSPI #1",
+        "subsystems": {}
+      },
+      "7e38": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #1",
+        "subsystems": {}
+      },
+      "7e39": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #2",
+        "subsystems": {}
+      },
+      "7e3a": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #3",
+        "subsystems": {}
+      },
+      "7e3b": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #4",
+        "subsystems": {}
+      },
+      "7e3c": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #5",
+        "subsystems": {}
+      },
+      "7e3d": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #6",
+        "subsystems": {}
+      },
+      "7e3e": {
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #7",
         "subsystems": {}
       },
       "7e3f": {
-        "name": "Meteor Lake-H/U PCIe Root Port #8",
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #8",
         "subsystems": {}
       },
       "7e40": {
@@ -71157,127 +71217,183 @@
         }
       },
       "7e45": {
-        "name": "Meteor Lake-P Integrated Sensor Hub",
+        "name": "Core Ultra Processors (Series PS) ISH",
         "subsystems": {}
       },
       "7e46": {
-        "name": "Meteor Lake-P Serial IO SPI Controller #2",
+        "name": "Core Ultra Processors (Series PS) GSPI #2",
+        "subsystems": {}
+      },
+      "7e48": {
+        "name": "Core Ultra Processors (Series PS) THC #0 ID1",
+        "subsystems": {}
+      },
+      "7e49": {
+        "name": "Core Ultra Processors (Series PS) THC #0 ID2",
+        "subsystems": {}
+      },
+      "7e4a": {
+        "name": "Core Ultra Processors (Series PS) THC #1 ID1",
+        "subsystems": {}
+      },
+      "7e4b": {
+        "name": "Core Ultra Processors (Series PS) THC #1 ID2",
         "subsystems": {}
       },
       "7e4c": {
-        "name": "Meteor Lake-P Gaussian & Neural-Network Accelerator",
+        "name": "Core Ultra Processors (Series PS) GNA",
         "subsystems": {}
       },
       "7e4d": {
-        "name": "Meteor Lake-H/U PCIe Root Port #9",
+        "name": "Core Ultra Processors (Series PS) PCIe Root Port #9",
         "subsystems": {}
       },
       "7e50": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #4",
+        "name": "Core Ultra Processors (Series PS) I2C #4",
         "subsystems": {}
       },
       "7e51": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #5",
+        "name": "Core Ultra Processors (Series PS) I2C #5",
         "subsystems": {}
       },
       "7e52": {
-        "name": "Meteor Lake-P Serial IO UART Controller #2",
+        "name": "Core Ultra Processors (Series PS) UART #2",
+        "subsystems": {}
+      },
+      "7e58": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #1",
+        "subsystems": {}
+      },
+      "7e59": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #2",
+        "subsystems": {}
+      },
+      "7e5a": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #3",
+        "subsystems": {}
+      },
+      "7e63": {
+        "name": "Core Ultra Processors (Series PS) SATA (AHCI)",
+        "subsystems": {}
+      },
+      "7e67": {
+        "name": "Core Ultra Processors (Series PS) SATA (RAID 0/1/5/10) Premium",
         "subsystems": {}
       },
       "7e70": {
-        "name": "Meteor Lake-P CSME HECI #1",
+        "name": "Core Ultra Processors (Series PS) CSME HECI #1",
+        "subsystems": {}
+      },
+      "7e71": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #2",
+        "subsystems": {}
+      },
+      "7e72": {
+        "name": "Core Ultra Processors (Series PS) CSME IDE-R",
         "subsystems": {}
       },
       "7e73": {
-        "name": "Meteor Lake-P Keyboard and Text (KT) Redirection",
+        "name": "Core Ultra Processors (Series PS) CSME KT-R",
+        "subsystems": {}
+      },
+      "7e74": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #3",
+        "subsystems": {}
+      },
+      "7e75": {
+        "name": "Core Ultra Processors (Series PS) CSME HECI #4",
         "subsystems": {}
       },
       "7e78": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #0",
+        "name": "Core Ultra Processors (Series PS) I2C #0",
         "subsystems": {}
       },
       "7e79": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #1",
+        "name": "Core Ultra Processors (Series PS) I2C #1",
         "subsystems": {}
       },
       "7e7a": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #2",
+        "name": "Core Ultra Processors (Series PS) I2C #2",
         "subsystems": {}
       },
       "7e7b": {
-        "name": "Meteor Lake-P Serial IO I2C Controller #3",
+        "name": "Core Ultra Processors (Series PS) I2C #3",
+        "subsystems": {}
+      },
+      "7e7c": {
+        "name": "Core Ultra Processors (Series PS) I3C",
         "subsystems": {}
       },
       "7e7d": {
-        "name": "Meteor Lake-P USB 3.2 Gen 2x1 xHCI Host Controller",
+        "name": "Core Ultra Processors (Series PS) USB xHCI",
         "subsystems": {}
       },
       "7e7e": {
-        "name": "Meteor Lake-P USB Device Controller",
+        "name": "Core Ultra Processors (Series PS) USB xDCI",
         "subsystems": {}
       },
       "7e7f": {
-        "name": "Meteor Lake-H/U Shared SRAM",
+        "name": "Core Ultra Processors (Series PS) Shared SRAM",
         "subsystems": {}
       },
       "7ec0": {
-        "name": "Core Ultra 200 Series Processors USB xHCI",
+        "name": "Core Ultra Processors (Series 200/PS) USB xHCI",
         "subsystems": {}
       },
       "7ec1": {
-        "name": "Core Ultra 200 Series Processors USB xDCI",
+        "name": "Core Ultra Processors (Series 200/PS) USB xDCI",
         "subsystems": {}
       },
       "7ec2": {
-        "name": "Core Ultra 200 Series Processors Thunderbolt DMA0",
+        "name": "Core Ultra Processors (Series 200/PS) Thunderbolt DMA0",
         "subsystems": {}
       },
       "7ec3": {
-        "name": "Core Ultra 200 Series Processors Thunderbolt DMA1",
+        "name": "Core Ultra Processors (Series 200/PS) Thunderbolt DMA1",
         "subsystems": {}
       },
       "7ec4": {
-        "name": "Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #16",
+        "name": "Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #16",
         "subsystems": {}
       },
       "7ec5": {
-        "name": "Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #17",
+        "name": "Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #17",
         "subsystems": {}
       },
       "7ec6": {
-        "name": "Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #18",
+        "name": "Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #18",
         "subsystems": {}
       },
       "7ec7": {
-        "name": "Core Ultra 200 Series Processors USB Type-C Subsystem PCIe Root Port #19",
+        "name": "Core Ultra Processors (Series 200/PS) USB-C PCIe Root Port #19",
         "subsystems": {}
       },
       "7ec8": {
-        "name": "Core Ultra 200 Series Processors P2SB (IOE)",
+        "name": "Core Ultra Processors (Series 200/PS) P2SB",
         "subsystems": {}
       },
       "7ec9": {
-        "name": "Core Ultra 200H/200V Series Processors IEH (IOE)",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) IEH",
         "subsystems": {}
       },
       "7eca": {
-        "name": "Core Ultra 200 Series Processors PCIe Root Port #10",
+        "name": "Core Ultra Processors (Series 200/PS) PCIe Root Port #10",
         "subsystems": {}
       },
       "7ecb": {
-        "name": "Core Ultra 200H/200V Series Processors PCIe Root Port #11 (PXPE)",
+        "name": "Core Ultra Processors (Series 200H/200V/PS) PCIe Root Port #11",
         "subsystems": {}
       },
       "7ecc": {
-        "name": "Core Ultra 200 Series Processors PCIe Root Port #12",
+        "name": "Core Ultra Processors (Series 200/PS) PCIe Root Port #12",
         "subsystems": {}
       },
       "7ece": {
-        "name": "Core Ultra 200 Series Processors PMC (IOE)",
+        "name": "Core Ultra Processors (Series 200/PS) PMC",
         "subsystems": {}
       },
       "7ecf": {
-        "name": "Core Ultra 200 Series Processors Shared SRAM (IOE)",
+        "name": "Core Ultra Processors (Series 200/PS) Shared SRAM",
         "subsystems": {}
       },
       "7f03": {
@@ -71858,52 +71974,72 @@
         "name": "Platform Controller Hub EG20T IEEE 1588 Hardware Assist",
         "subsystems": {}
       },
+      "8a00": {
+        "name": "10th Gen Core Processor Y 2 Cores Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "8a02": {
+        "name": "10th Gen Core Processor U 2 Cores Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
       "8a03": {
         "name": "Processor Power and Thermal Controller",
         "subsystems": {}
       },
       "8a0d": {
-        "name": "Ice Lake Thunderbolt 3 NHI #1",
+        "name": "10th Gen Core Processor Thunderbolt DMA #0",
+        "subsystems": {}
+      },
+      "8a10": {
+        "name": "10th Gen Core Processor Y 4 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "8a11": {
-        "name": "GNA Scoring Accelerator Module",
+        "name": "10th Gen Core Processor GNA",
         "subsystems": {}
       },
       "8a12": {
-        "name": "Ice Lake-LP Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor U 4 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "8a13": {
-        "name": "Ice Lake Thunderbolt 3 USB Controller",
+        "name": "10th Gen Core Processor USB xHCI",
         "subsystems": {}
       },
       "8a14": {
         "name": "Ice Lake Processor Host Bridge/DRAM Registers",
         "subsystems": {}
       },
+      "8a15": {
+        "name": "10th Gen Core Processor USB xDCI",
+        "subsystems": {}
+      },
       "8a17": {
-        "name": "Ice Lake Thunderbolt 3 NHI #0",
+        "name": "10th Gen Core Processor Thunderbolt DMA #1",
         "subsystems": {}
       },
       "8a19": {
-        "name": "Image Signal Processor",
+        "name": "10th Gen Core Processor IPU",
         "subsystems": {}
       },
       "8a1d": {
-        "name": "Ice Lake Thunderbolt 3 PCI Express Root Port #0",
+        "name": "10th Gen Core Processor Thunderbolt PCIe Root Port #0",
         "subsystems": {}
       },
       "8a1f": {
-        "name": "Ice Lake Thunderbolt 3 PCI Express Root Port #1",
+        "name": "10th Gen Core Processor Thunderbolt PCIe Root Port #1",
         "subsystems": {}
       },
       "8a21": {
-        "name": "Ice Lake Thunderbolt 3 PCI Express Root Port #2",
+        "name": "10th Gen Core Processor Thunderbolt PCIe Root Port #2",
         "subsystems": {}
       },
       "8a23": {
-        "name": "Ice Lake Thunderbolt 3 PCI Express Root Port #3",
+        "name": "10th Gen Core Processor Thunderbolt PCIe Root Port #3",
+        "subsystems": {}
+      },
+      "8a29": {
+        "name": "10th Gen Core Processor ITH",
         "subsystems": {}
       },
       "8a51": {
@@ -73375,7 +73511,7 @@
         "subsystems": {}
       },
       "9b33": {
-        "name": "Comet Lake-S 6c Host Bridge/DRAM Controller",
+        "name": "10th Gen Core Processor S 10 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b41": {
@@ -73394,27 +73530,27 @@
         }
       },
       "9b43": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor S 8 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b44": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor H 8 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b51": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor v1 U 6 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b53": {
-        "name": "Comet Lake-S 6c Host Bridge/DRAM Controller",
+        "name": "10th Gen Core Processor S 6 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b54": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor H 6 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b61": {
-        "name": "Comet Lake-U v1 4c Host Bridge/DRAM Controller",
+        "name": "10th Gen Core Processor v1 U 4 Cores Host Bridge/DRAM Controller",
         "subsystems": {
           "1028 09be": {
             "name": "Latitude 7410",
@@ -73424,11 +73560,19 @@
         }
       },
       "9b63": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor S 4 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9b64": {
-        "name": "10th Gen Core Processor Host Bridge/DRAM Registers",
+        "name": "10th Gen Core Processor H 4 Cores Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "9b71": {
+        "name": "10th Gen Core Processor v1 U 4 Cores Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "9b73": {
+        "name": "10th Gen Core Processor S 2 Cores Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "9ba4": {
@@ -74922,183 +75066,183 @@
         "subsystems": {}
       },
       "a082": {
-        "name": "500 Series Chipset Family On-Package eSPI Controller",
+        "name": "500 Series Chipset On-Package eSPI",
         "subsystems": {}
       },
       "a0a0": {
-        "name": "500 Series Chipset Family On-Package Primary-to-Sideband Bridge (P2SB)",
+        "name": "500 Series Chipset On-Package P2SB",
         "subsystems": {}
       },
       "a0a1": {
-        "name": "500 Series Chipset Family On-Package Power Management Controller (PMC)",
+        "name": "500 Series Chipset On-Package PMC",
         "subsystems": {}
       },
       "a0a3": {
-        "name": "500 Series Chipset Family On-Package System Management Bus (SMBus)",
+        "name": "500 Series Chipset On-Package SMBus",
         "subsystems": {}
       },
       "a0a4": {
-        "name": "500 Series Chipset Family On-Package SPI (flash) Controller",
+        "name": "500 Series Chipset On-Package SPI (flash) Controller",
         "subsystems": {}
       },
       "a0a6": {
-        "name": "500 Series Chipset Family On-Package Trace Hub",
+        "name": "500 Series Chipset On-Package Trace Hub",
         "subsystems": {}
       },
       "a0a8": {
-        "name": "500 Series Chipset Family On-Package UART Controller #0",
+        "name": "500 Series Chipset On-Package UART #0",
         "subsystems": {}
       },
       "a0a9": {
-        "name": "500 Series Chipset Family On-Package UART Controller #1",
+        "name": "500 Series Chipset On-Package UART #1",
         "subsystems": {}
       },
       "a0aa": {
-        "name": "500 Series Chipset Family On-Package Generic SPI (GSPI) #0",
+        "name": "500 Series Chipset On-Package GSPI #0",
         "subsystems": {}
       },
       "a0ab": {
-        "name": "500 Series Chipset Family On-Package Generic SPI (GSPI) #1",
+        "name": "500 Series Chipset On-Package GSPI #1",
         "subsystems": {}
       },
       "a0b0": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #9",
+        "name": "500 Series Chipset On-Package PCIe Root Port #9",
         "subsystems": {}
       },
       "a0b1": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #10",
+        "name": "500 Series Chipset On-Package PCIe Root Port #10",
         "subsystems": {}
       },
       "a0b2": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #11",
+        "name": "500 Series Chipset On-Package PCIe Root Port #11",
         "subsystems": {}
       },
       "a0b3": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #12",
+        "name": "500 Series Chipset On-Package PCIe Root Port #12",
         "subsystems": {}
       },
       "a0b8": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #1",
+        "name": "500 Series Chipset On-Package PCIe Root Port #1",
         "subsystems": {}
       },
       "a0b9": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #2",
+        "name": "500 Series Chipset On-Package PCIe Root Port #2",
         "subsystems": {}
       },
       "a0ba": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #3",
+        "name": "500 Series Chipset On-Package PCIe Root Port #3",
         "subsystems": {}
       },
       "a0bb": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #4",
+        "name": "500 Series Chipset On-Package PCIe Root Port #4",
         "subsystems": {}
       },
       "a0bc": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #5",
+        "name": "500 Series Chipset On-Package PCIe Root Port #5",
         "subsystems": {}
       },
       "a0bd": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #6",
+        "name": "500 Series Chipset On-Package PCIe Root Port #6",
         "subsystems": {}
       },
       "a0be": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #7",
+        "name": "500 Series Chipset On-Package PCIe Root Port #7",
         "subsystems": {}
       },
       "a0bf": {
-        "name": "500 Series Chipset Family On-Package PCI Express Root Port #8",
+        "name": "500 Series Chipset On-Package PCIe Root Port #8",
         "subsystems": {}
       },
       "a0c5": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #4",
+        "name": "500 Series Chipset On-Package I2C #4",
         "subsystems": {}
       },
       "a0c6": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #5",
+        "name": "500 Series Chipset On-Package I2C #5",
         "subsystems": {}
       },
       "a0c7": {
-        "name": "500 Series Chipset Family On-Package UART Controller #2",
+        "name": "500 Series Chipset On-Package UART #2",
         "subsystems": {}
       },
       "a0c8": {
-        "name": "500 Series Chipset Family On-Package High Definition Audio (HD Audio)",
+        "name": "500 Series Chipset On-Package HD Audio",
         "subsystems": {}
       },
       "a0d0": {
-        "name": "500 Series Chipset Family On-Package Touch Host Controller #0",
+        "name": "500 Series Chipset On-Package THC #0",
         "subsystems": {}
       },
       "a0d1": {
-        "name": "500 Series Chipset Family On-Package Touch Host Controller #1",
+        "name": "500 Series Chipset On-Package THC #1",
         "subsystems": {}
       },
       "a0d3": {
-        "name": "500 Series Chipset Family On-Package SATA Controller (AHCI)",
+        "name": "500 Series Chipset On-Package SATA (AHCI)",
         "subsystems": {}
       },
       "a0d5": {
-        "name": "500 Series Chipset Family On-Package SATA Controller (RAID 0/1/5/10) no premium",
+        "name": "500 Series Chipset On-Package SATA (RAID 0/1/5/10) no premium",
         "subsystems": {}
       },
       "a0d7": {
-        "name": "500 Series Chipset Family On-Package SATA Controller (RAID 0/1/5/10) premium",
+        "name": "500 Series Chipset On-Package SATA (RAID 0/1/5/10) premium",
         "subsystems": {}
       },
       "a0da": {
-        "name": "500 Series Chipset Family On-Package UART Controller #3",
+        "name": "500 Series Chipset On-Package UART #3",
         "subsystems": {}
       },
       "a0e0": {
-        "name": "500 Series Chipset Family On-Package CSME HECI #1",
+        "name": "500 Series Chipset On-Package CSME HECI #1",
         "subsystems": {}
       },
       "a0e1": {
-        "name": "500 Series Chipset Family On-Package CSME HECI #2",
+        "name": "500 Series Chipset On-Package CSME HECI #2",
         "subsystems": {}
       },
       "a0e2": {
-        "name": "500 Series Chipset Family On-Package CSME IDE Redirection (IDE-R)",
+        "name": "500 Series Chipset On-Package CSME IDE-R",
         "subsystems": {}
       },
       "a0e3": {
-        "name": "500 Series Chipset Family On-Package CSME Keyboard and Text (KT) Redirection",
+        "name": "500 Series Chipset On-Package CSME KT-R",
         "subsystems": {}
       },
       "a0e4": {
-        "name": "500 Series Chipset Family On-Package CSME HECI #3",
+        "name": "500 Series Chipset On-Package CSME HECI #3",
         "subsystems": {}
       },
       "a0e5": {
-        "name": "500 Series Chipset Family On-Package CSME HECI #4",
+        "name": "500 Series Chipset On-Package CSME HECI #4",
         "subsystems": {}
       },
       "a0e8": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #0",
+        "name": "500 Series Chipset On-Package I2C #0",
         "subsystems": {}
       },
       "a0e9": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #1",
+        "name": "500 Series Chipset On-Package I2C #1",
         "subsystems": {}
       },
       "a0ea": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #2",
+        "name": "500 Series Chipset On-Package I2C #2",
         "subsystems": {}
       },
       "a0eb": {
-        "name": "500 Series Chipset Family On-Package I2C Controller #3",
+        "name": "500 Series Chipset On-Package I2C #3",
         "subsystems": {}
       },
       "a0ed": {
-        "name": "500 Series Chipset Family On-Package USB 3.2 Gen 2x1 (10 Gbs) xHCI Host Controller",
+        "name": "500 Series Chipset On-Package USB (10 Gbs) xHCI",
         "subsystems": {}
       },
       "a0ee": {
-        "name": "500 Series Chipset Family On-Package USB 3.2 Gen 1x1 (5 Gbs) Device Controller (xDCI)",
+        "name": "500 Series Chipset On-Package USB (5 Gbs) xDCI",
         "subsystems": {}
       },
       "a0ef": {
-        "name": "500 Series Chipset Family On-Package Shared SRAM",
+        "name": "500 Series Chipset On-Package Shared SRAM",
         "subsystems": {}
       },
       "a0f0": {
@@ -75112,15 +75256,15 @@
         }
       },
       "a0fb": {
-        "name": "500 Series Chipset Family On-Package Generic SPI (GSPI) #2",
+        "name": "500 Series Chipset On-Package GSPI #2",
         "subsystems": {}
       },
       "a0fc": {
-        "name": "500 Series Chipset Family On-Package Integrated Sensor Hub",
+        "name": "500 Series Chipset On-Package ISH",
         "subsystems": {}
       },
       "a0fd": {
-        "name": "500 Series Chipset Family On-Package Generic SPI (GSPI) #3",
+        "name": "500 Series Chipset On-Package GSPI #3",
         "subsystems": {}
       },
       "a102": {
@@ -77036,15 +77180,27 @@
         "subsystems": {}
       },
       "a700": {
-        "name": "Raptor Lake-S Host Bridge/DRAM Controller",
+        "name": "13th/14th Gen Core Processor 8P+16E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a702": {
+        "name": "13th/14th Gen Core Processor 8P+16E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a703": {
-        "name": "Raptor Lake-S Host Bridge/DRAM Controller",
+        "name": "13th Gen Core Processor 8P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a704": {
+        "name": "13th/14th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a705": {
+        "name": "13th/14th Gen Core Processor 6P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a706": {
-        "name": "Raptor Lake-P 6p+8e cores Host Bridge/DRAM Controller",
+        "name": "13th Gen Core Processor/Core Processor (Series 2) 6P+8E Host Bridge/DRAM Controller",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77054,19 +77210,59 @@
         }
       },
       "a707": {
-        "name": "Raptor Lake-P/U 4p+8e cores Host Bridge/DRAM Controller",
+        "name": "13th Gen Core Processor/Core Processor (Series 2) 4P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a708": {
-        "name": "Raptor Lake-P/U 2p+8e cores Host Bridge/DRAM Controller",
+        "name": "13th Gen Core Processor/Core Processor (Series 1/2) 2P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a709": {
+        "name": "13th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a70a": {
+        "name": "13th Gen Core Processor 4P+8E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a70d": {
-        "name": "Raptor Lake PCI Express 5.0 Graphics Port (PEG010)",
+        "name": "13th/14th Gen Core Processor PCIe Root Port",
+        "subsystems": {}
+      },
+      "a711": {
+        "name": "Xeon E2400/6300 Processor 8P+0E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a712": {
+        "name": "Xeon E2400/6300 Processor 6P+0E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a713": {
+        "name": "Xeon E2400/6300 Processor 4P+0E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a715": {
+        "name": "13th Gen Core Processor/Core Processor (Series 2) 6P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a716": {
+        "name": "13th Gen Core Processor/Core Processor (Series 2) 4P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a719": {
+        "name": "13th/14th Gen Core Processor 6P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a71b": {
+        "name": "13th Gen Core Processor/Core Processor (Series 1/2) 2P+4E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a71c": {
+        "name": "13th Gen Core Processor 1P+4E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a71d": {
-        "name": "Raptor Lake Dynamic Platform and Thermal Framework Processor Participant",
+        "name": "13th/14th Gen Core Processor DTT",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77076,7 +77272,7 @@
         }
       },
       "a71e": {
-        "name": "Raptor Lake-P Thunderbolt 4 USB Controller",
+        "name": "13th/14th Gen Core Processor USB xHCI",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77097,12 +77293,28 @@
         "name": "Raptor Lake-P [UHD Graphics]",
         "subsystems": {}
       },
+      "a728": {
+        "name": "13th/14th Gen Core Processor 8P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a729": {
+        "name": "13th/14th Gen Core Processor 8P+12E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a72a": {
+        "name": "13th/14th Gen Core Processor 6P+8E Host Bridge/DRAM Controller",
+        "subsystems": {}
+      },
+      "a72d": {
+        "name": "13th/14th Gen Core Processor PCIe Root Port",
+        "subsystems": {}
+      },
       "a72f": {
         "name": "Raptor Lake-P Thunderbolt 4 PCI Express Root Port #2",
         "subsystems": {}
       },
       "a73e": {
-        "name": "Raptor Lake-P Thunderbolt 4 NHI #0",
+        "name": "13th/14th Gen Core Processor Thunderbolt DMA0",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77112,15 +77324,15 @@
         }
       },
       "a740": {
-        "name": "Raptor Lake-S 8+12 - Host Bridge/DRAM Controller",
+        "name": "14th Gen Core Processor 8P+12E Host Bridge/DRAM Controller",
         "subsystems": {}
       },
       "a74d": {
-        "name": "Raptor Lake PCI Express 4.0 Graphics Port",
+        "name": "13th/14th Gen Core Processor PCIe Root Port",
         "subsystems": {}
       },
       "a74f": {
-        "name": "GNA Scoring Accelerator module",
+        "name": "13th/14th Gen Core Processor GNA",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77134,15 +77346,19 @@
         "subsystems": {}
       },
       "a76d": {
-        "name": "Raptor Lake-P Thunderbolt 4 NHI #1",
+        "name": "13th/14th Gen Core Processor Thunderbolt DMA1",
         "subsystems": {}
       },
       "a76e": {
         "name": "Raptor Lake-P Thunderbolt 4 PCI Express Root Port #0",
         "subsystems": {}
       },
+      "a76f": {
+        "name": "13th/14th Gen Core Processor Trace Hub",
+        "subsystems": {}
+      },
       "a77d": {
-        "name": "Raptor Lake Crashlog and Telemetry",
+        "name": "13th/14th Gen Core Processor Crash Log and Telemetry",
         "subsystems": {
           "1028 0c06": {
             "name": "Precision 3580",
@@ -77152,7 +77368,7 @@
         }
       },
       "a77f": {
-        "name": "RST Volume Management Device Controller",
+        "name": "13th/14th Gen Core Processor VMD",
         "subsystems": {}
       },
       "a780": {
