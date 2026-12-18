@@ -68867,6 +68867,10 @@
         "name": "CRI",
         "subsystems": {}
       },
+      "6751": {
+        "name": "CRI",
+        "subsystems": {}
+      },
       "6e23": {
         "name": "Nova Lake PCH-S SMbus Controller",
         "subsystems": {}
