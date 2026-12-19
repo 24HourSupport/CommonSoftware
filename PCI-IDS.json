@@ -413,6 +413,10 @@
           }
         }
       },
+      "190b": {
+        "name": "Medusa Point [Radeon 940M / 960M Graphics]",
+        "subsystems": {}
+      },
       "3150": {
         "name": "RV380/M24 [Mobility Radeon X600]",
         "subsystems": {
